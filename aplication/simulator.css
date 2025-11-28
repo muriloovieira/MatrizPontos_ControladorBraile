@@ -1,0 +1,55 @@
+#matrix-container {
+    display: grid;
+    grid-template-columns: repeat(100, 5px); /* 100 colunas, cada célula com 5px */
+    grid-template-rows: repeat(100, 5px); /* 100 linhas, cada célula com 5px */
+    width: 500px; /* 100 * 5px */
+    height: 500px; /* 100 * 5px */
+    border: 1px solid #ccc;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 5px;
+    height: 5px;
+    background-color: #eee; /* Cor padrão para células vazias */
+}
+
+/* Cores para os 9 níveis de profundidade (0 a 8) */
+/* Nível 0 (mais claro/distante) - Cor mais clara */
+.level-0 { background-color: #FFFFFF; } /* Branco */
+.level-1 { background-color: #E0E0E0; }
+.level-2 { background-color: #C0C0C0; }
+.level-3 { background-color: #A0A0A0; }
+.level-4 { background-color: #808080; } /* Cinza médio */
+.level-5 { background-color: #606060; }
+.level-6 { background-color: #404040; }
+.level-7 { background-color: #202020; }
+.level-8 { background-color: #000000; } /* Preto (mais escuro/perto) */
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#legend {
+    margin-top: 20px;
+    display: inline-block;
+    text-align: left;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.color-box {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #000;
+    margin-right: 10px;
+}

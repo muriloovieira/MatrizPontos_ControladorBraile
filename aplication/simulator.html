@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Matriz de Pinos Tátil</title>
+    <link rel="stylesheet" href="simulator.css">
+</head>
+<body>
+    <h1>Simulador de Matriz de Pinos Tátil</h1>
+    <div id="matrix-container"></div>
+    <input type="file" id="matrixFileInput" accept=".json">
+    <button onclick="loadMatrixFromFile()">Carregar Matriz</button>
+    <p>Escuro (Perto) = Pino Alto | Claro (Distante) = Pino Baixo</p>
+    <div id="legend">
+        <div class="legend-item"><span class="color-box level-8"></span> Nível 8 (Mais Alto)</div>
+        <div class="legend-item"><span class="color-box level-7"></span> Nível 7</div>
+        <div class="legend-item"><span class="color-box level-6"></span> Nível 6</div>
+        <div class="legend-item"><span class="color-box level-5"></span> Nível 5</div>
+        <div class="legend-item"><span class="color-box level-4"></span> Nível 4</div>
+        <div class="legend-item"><span class="color-box level-3"></span> Nível 3</div>
+        <div class="legend-item"><span class="color-box level-2"></span> Nível 2</div>
+        <div class="legend-item"><span class="color-box level-1"></span> Nível 1</div>
+        <div class="legend-item"><span class="color-box level-0"></span> Nível 0 (Mais Baixo)</div>
+    </div>
+
+    <script src="simulator.js"></script>
+</body>
+</html>
